@@ -1,0 +1,22 @@
+<!-- Loaded automatically by the game; do not list this in the .toc.
+     Adding a category in Quotes.lua? Add a matching binding here if you want a key for it. -->
+<Bindings>
+  <Binding name="SOUNDBOARD_TOGGLE" header="SOUNDBOARD" category="ADDONS">
+    SoundBoard_Toggle()
+  </Binding>
+  <Binding name="SOUNDBOARD_RANDOM_ALL" category="ADDONS">
+    SoundBoard_Random("all")
+  </Binding>
+  <Binding name="SOUNDBOARD_RANDOM_ARRIVAL" category="ADDONS">
+    SoundBoard_Random("arrival")
+  </Binding>
+  <Binding name="SOUNDBOARD_RANDOM_BATTLE" category="ADDONS">
+    SoundBoard_Random("battle")
+  </Binding>
+  <Binding name="SOUNDBOARD_RANDOM_VICTORY" category="ADDONS">
+    SoundBoard_Random("victory")
+  </Binding>
+  <Binding name="SOUNDBOARD_RANDOM_BRAG" category="ADDONS">
+    SoundBoard_Random("brag")
+  </Binding>
+</Bindings>
