@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: SoundBoard
+## Notes: A grid of character catchphrases, each with its own emote.
+## Version: 1.0.0
+## SavedVariables: SoundBoardDB
+## Authoer: BigAlf
+
+Quotes.lua
+SoundBoard.lua
