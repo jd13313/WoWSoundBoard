@@ -62,10 +62,14 @@ local function PlayRandom(key)
   end
   if #pool == 0 then return false end
 
-  local index = math.random(#pool)
-  if #pool > 1 and pool[index] == lastPick[key] then
-    index = index % #pool + 1
+  local eligible = {}
+  for _, entry in ipairs(pool) do
+    if entry ~= lastPick[key] then
+      eligible[#eligible + 1] = entry
+    end
   end
+  if #eligible > 0 then pool = eligible end
+  local index = math.random(#pool)
   if not Play(pool[index]) then return false end
   lastPick[key] = pool[index]
   return true
